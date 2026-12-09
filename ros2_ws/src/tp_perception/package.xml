@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>tp_perception</name>
+  <version>0.1.0</version>
+  <description>텀프로젝트 인지 노드 — 카메라(OpenCV)·라이다(점군) 결과만 /tp/* 로 냄. 제어 없음.</description>
+  <maintainer email="student@example.com">TP team</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

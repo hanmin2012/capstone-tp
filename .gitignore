@@ -1,0 +1,11 @@
+slprj/
+*.slxc
+*.asv
+__pycache__/
+*.autosave
+# 가산 F — 키·임시 파일은 올리지 않음
+.env
+*.key
+voice_in/
+results/f3_voice/_noisy/
++bus_conv_fcns/
